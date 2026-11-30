@@ -13,7 +13,7 @@
    <p align="left">
    <sub>$\color{#9a7262}{ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤиㅤскочићешㅤнаㅤменеㅤ}$</sub>
   
-ㅤㅤㅤㅤ<a href="https://jainatriu.neocities.org/jainatriu">neocities</a> <a href="https://archipelago.straw.page">strawpage</a> <a href="https://jainatriu.atabook.org/">atabook</a> <a href="https://guns.lol/jainatriu/">other socials</a> <img widht=500 height=550 img src="https://github.com/freakedoutboy/freakedoutboy/blob/main/assets/mikey.png"> </a> 
+ㅤㅤㅤㅤ<a href="https://jainatriu.neocities.org/jainatriu">neocities</a> <a href="https://archipelago.straw.page">strawpage</a> <a href="https://jainatriu.atabook.org/">atabook</a> <a href="https://guns.lol/jainatriu/">other socials</a> <a href="https://colormytree.me/2026/01JEZHTSXS7E9FSCMFXZMRS60J">color my tree</a> <img widht=500 height=550 img src="https://github.com/freakedoutboy/freakedoutboy/blob/main/assets/mikey.png"> </a> 
 
 ㅤ
 
